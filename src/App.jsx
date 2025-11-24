@@ -56,10 +56,10 @@ function App() {
         <div className="container mx-auto px-4 py-6">
           <div>
             <h1 className="text-3xl font-bold text-gray-800">
-              🛍️ AI Product Recommender
+              🛍️ Product Recommendation System
             </h1>
             <p className="text-gray-600 mt-1">
-              Find the perfect products with AI-powered recommendations
+              Find the perfect products with LLM-Agent powered recommendations
             </p>
           </div>
         </div>
@@ -122,7 +122,7 @@ function App() {
         <div className="container mx-auto px-4 py-6 text-center text-gray-600">
           <p className="text-sm">
             Powered by <span className="font-semibold text-blue-600">Groq AI</span> • 
-            Built with <span className="font-semibold">React</span> & <span className="font-semibold">Tailwind CSS</span>
+            Built with <span className="font-semibold">React</span> & <span className="font-semibold">Tailwind</span>
           </p>
         </div>
       </footer>
